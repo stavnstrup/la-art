@@ -59,6 +59,8 @@ def process_csv(filename, category):
         reader = csv.DictReader(f)
 
         for row in reader:
+            if row["id"] == "":
+                continue
             id_val = int(row["id"])
             ex = row["exhibition"].strip().lower() == "x"
             lab = row["labels"].strip().lower() == "x"
