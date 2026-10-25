@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "uden-titel-2"
 weight: "60"
+exhibition: "x"
+exOrder: 1
+labels: ""
 ---

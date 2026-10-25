@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "dreamscape"
 weight: "230"
+exhibition: "x"
+exOrder: 6
+labels: ""
 ---

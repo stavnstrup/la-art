@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "fald"
 weight: "380"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

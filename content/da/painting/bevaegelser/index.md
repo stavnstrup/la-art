@@ -13,4 +13,7 @@ medie: "painting"
 draft: "True"
 slug: "bevaegelser"
 weight: "510"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

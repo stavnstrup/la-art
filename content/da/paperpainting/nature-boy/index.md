@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "nature-boy"
 weight: "390"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

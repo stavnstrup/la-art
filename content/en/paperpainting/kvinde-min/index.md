@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "kvinde-min"
 weight: "200"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

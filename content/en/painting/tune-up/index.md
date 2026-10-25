@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "tune-up"
 weight: "220"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

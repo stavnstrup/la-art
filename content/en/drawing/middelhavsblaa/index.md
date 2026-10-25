@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "middelhavsblaa"
 weight: "20"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

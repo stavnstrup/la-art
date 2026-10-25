@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "piletraeer-i-mosen"
 weight: "120"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "partout"
 weight: "430"
+exhibition: "x"
+exOrder: 20
+labels: ""
 ---

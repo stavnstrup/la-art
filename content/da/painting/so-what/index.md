@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "so-what"
 weight: "80"
+exhibition: "x"
+exOrder: 1
+labels: ""
 ---

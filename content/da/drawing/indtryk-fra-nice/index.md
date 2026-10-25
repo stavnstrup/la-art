@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "indtryk-fra-nice"
 weight: "10"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

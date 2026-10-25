@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "spejling-i-droemme"
 weight: "190"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "True"
 slug: "efteraar"
 weight: ""
+exhibition: ""
+exOrder: 
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "mystery"
 weight: "420"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

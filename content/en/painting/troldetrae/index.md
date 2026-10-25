@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "troldetrae"
 weight: "30"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

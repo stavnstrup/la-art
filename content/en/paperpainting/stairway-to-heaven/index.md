@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "stairway-to-heaven"
 weight: "500"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

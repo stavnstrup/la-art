@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "energi"
 weight: "280"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

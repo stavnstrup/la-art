@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "klippesten-i-aarsdale"
 weight: "130"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

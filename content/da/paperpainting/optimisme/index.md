@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "optimisme"
 weight: "320"
+exhibition: "x"
+exOrder: 17
+labels: ""
 ---

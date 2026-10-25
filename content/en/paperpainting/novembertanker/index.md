@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "novembertanker"
 weight: "290"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

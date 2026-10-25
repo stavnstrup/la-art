@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "hammerknuden"
 weight: "600"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

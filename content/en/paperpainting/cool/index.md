@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "cool"
 weight: "260"
+exhibition: "x"
+exOrder: 15
+labels: ""
 ---

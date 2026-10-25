@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "True"
 slug: "boern-i-vesterhavet"
 weight: "370"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

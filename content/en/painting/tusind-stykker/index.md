@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "tusind-stykker"
 weight: "290"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

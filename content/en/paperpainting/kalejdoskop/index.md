@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "kalejdoskop"
 weight: "400"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

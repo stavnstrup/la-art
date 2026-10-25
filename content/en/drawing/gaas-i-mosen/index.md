@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "gaas-i-mosen"
 weight: "110"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

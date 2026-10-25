@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "blue-rocks"
 weight: "610"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

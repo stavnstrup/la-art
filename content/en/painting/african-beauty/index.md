@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "african-beauty"
 weight: "240"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

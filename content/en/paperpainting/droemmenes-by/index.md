@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "droemmenes-by"
 weight: "180"
+exhibition: "x"
+exOrder: 19
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "peace"
 weight: "470"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

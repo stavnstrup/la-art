@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "how-love-is-strong"
 weight: "360"
+exhibition: "x"
+exOrder: 16
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "efteraarstoner"
 weight: "410"
+exhibition: "x"
+exOrder: 6
+labels: ""
 ---

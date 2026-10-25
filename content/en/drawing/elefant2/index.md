@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "elefant2"
 weight: "60"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "the-band"
 weight: "110"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

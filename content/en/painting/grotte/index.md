@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "grotte"
 weight: "130"
+exhibition: "x"
+exOrder: 2
+labels: ""
 ---

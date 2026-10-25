@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "playful-piece"
 weight: "440"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

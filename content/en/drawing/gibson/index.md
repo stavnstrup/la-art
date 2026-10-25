@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "gibson"
 weight: "360"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "svaner-med-stil"
 weight: "240"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

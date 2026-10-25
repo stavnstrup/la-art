@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "blaa"
 weight: "540"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

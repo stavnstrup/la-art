@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "strudsepar"
 weight: "190"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

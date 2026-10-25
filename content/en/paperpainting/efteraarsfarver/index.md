@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "efteraarsfarver"
 weight: "230"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

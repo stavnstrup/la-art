@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "madonna"
 weight: "310"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

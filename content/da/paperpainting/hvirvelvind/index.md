@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "hvirvelvind"
 weight: "550"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

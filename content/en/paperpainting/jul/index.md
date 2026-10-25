@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "jul"
 weight: "460"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

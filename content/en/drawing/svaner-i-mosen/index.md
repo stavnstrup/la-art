@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "svaner-i-mosen"
 weight: "230"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

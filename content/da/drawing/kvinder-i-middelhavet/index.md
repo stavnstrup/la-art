@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "kvinder-i-middelhavet"
 weight: "330"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

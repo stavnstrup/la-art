@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "blue-in-green"
 weight: "330"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

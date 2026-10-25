@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "tre-vise-maend"
 weight: "240"
+exhibition: "x"
+exOrder: 18
+labels: ""
 ---

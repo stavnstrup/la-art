@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "vandrende-and"
 weight: "510"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

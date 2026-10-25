@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "indgang"
 weight: "440"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

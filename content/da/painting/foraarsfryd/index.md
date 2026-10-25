@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "foraarsfryd"
 weight: "490"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "legeplads"
 weight: "110"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

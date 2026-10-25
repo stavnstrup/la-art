@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "rummet"
 weight: "300"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "fortryllet"
 weight: "360"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "paa-vandring"
 weight: "40"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

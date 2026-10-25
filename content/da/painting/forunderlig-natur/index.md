@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "forunderlig-natur"
 weight: "470"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

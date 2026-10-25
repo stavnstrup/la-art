@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "carpe-diem"
 weight: "210"
+exhibition: "x"
+exOrder: 5
+labels: ""
 ---

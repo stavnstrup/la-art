@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "svanehan-ved-mosen"
 weight: "225"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

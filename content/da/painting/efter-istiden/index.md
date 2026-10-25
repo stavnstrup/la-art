@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "efter-istiden"
 weight: "180"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

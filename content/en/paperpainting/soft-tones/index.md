@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "soft-tones"
 weight: "270"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

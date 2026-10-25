@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "groen"
 weight: "550"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "sovende-klippesten"
 weight: "150"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "mademoiselle-printemps"
 weight: "140"
+exhibition: "x"
+exOrder: 14
+labels: "x"
 ---

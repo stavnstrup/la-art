@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "medusa"
 weight: "120"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "the-odd-couple"
 weight: "350"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

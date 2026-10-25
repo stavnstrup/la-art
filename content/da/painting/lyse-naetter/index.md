@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "lyse-naetter"
 weight: "60"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

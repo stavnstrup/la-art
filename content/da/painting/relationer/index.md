@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "relationer"
 weight: "300"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

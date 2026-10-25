@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "svanehan"
 weight: "210"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

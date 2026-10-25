@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "daadyr-i-dyrehaven"
 weight: "170"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

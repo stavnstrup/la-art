@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "udgang-i-mosen"
 weight: "100"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

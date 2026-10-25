@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "indian-summer"
 weight: "250"
+exhibition: "x"
+exOrder: 4
+labels: "x"
 ---

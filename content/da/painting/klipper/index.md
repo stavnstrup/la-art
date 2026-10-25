@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "klipper"
 weight: "460"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

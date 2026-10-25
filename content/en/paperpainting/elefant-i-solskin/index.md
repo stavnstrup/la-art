@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "elefant-i-solskin"
 weight: "570"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

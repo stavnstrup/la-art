@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "livscyklus"
 weight: "160"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

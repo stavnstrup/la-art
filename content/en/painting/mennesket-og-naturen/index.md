@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "mennesket-og-naturen"
 weight: "100"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

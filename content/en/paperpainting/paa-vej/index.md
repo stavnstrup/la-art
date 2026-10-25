@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "paa-vej"
 weight: "450"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

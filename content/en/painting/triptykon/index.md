@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "triptykon"
 weight: "530"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "blue-monk"
 weight: "50"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "symphony"
 weight: "580"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

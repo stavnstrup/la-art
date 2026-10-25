@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "light"
 weight: "590"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

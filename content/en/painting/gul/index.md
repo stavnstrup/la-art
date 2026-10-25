@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "gul"
 weight: "270"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

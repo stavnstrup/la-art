@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "vinter"
 weight: "580"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

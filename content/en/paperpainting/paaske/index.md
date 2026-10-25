@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "paaske"
 weight: "340"
+exhibition: "x"
+exOrder: 11
+labels: ""
 ---

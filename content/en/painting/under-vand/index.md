@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "under-vand"
 weight: "20"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

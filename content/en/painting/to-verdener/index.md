@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "to-verdener"
 weight: "450"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

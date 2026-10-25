@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "gammel-hunelefant"
 weight: "350"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

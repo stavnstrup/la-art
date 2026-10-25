@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "egern-paa-terrasse"
 weight: "160"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

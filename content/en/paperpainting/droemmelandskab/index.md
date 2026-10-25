@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "True"
 slug: "droemmelandskab"
 weight: ""
+exhibition: ""
+exOrder: 
+labels: ""
 ---

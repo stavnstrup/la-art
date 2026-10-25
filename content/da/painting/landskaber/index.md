@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "landskaber"
 weight: "200"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

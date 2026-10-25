@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "songbird"
 weight: "120"
+exhibition: ""
+exOrder: 
+labels: "x"
 ---

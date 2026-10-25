@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "japanisme"
 weight: "520"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

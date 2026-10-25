@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "indian-summer-vibes"
 weight: "480"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "maage-paa-bornholm"
 weight: "250"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

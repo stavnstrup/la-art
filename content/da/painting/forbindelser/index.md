@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "forbindelser"
 weight: "410"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

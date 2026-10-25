@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "komposition"
 weight: "10"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

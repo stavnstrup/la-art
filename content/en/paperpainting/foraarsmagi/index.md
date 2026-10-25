@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "foraarsmagi"
 weight: "490"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

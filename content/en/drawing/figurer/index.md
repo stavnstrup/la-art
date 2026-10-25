@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "figurer"
 weight: "280"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

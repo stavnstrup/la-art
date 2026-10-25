@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "naturens-lys"
 weight: "560"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

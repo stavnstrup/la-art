@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "nytaar"
 weight: "160"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

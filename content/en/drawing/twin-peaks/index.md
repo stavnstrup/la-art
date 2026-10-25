@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "twin-peaks"
 weight: "40"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

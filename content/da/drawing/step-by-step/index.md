@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "step-by-step"
 weight: "290"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "vildnis"
 weight: "540"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

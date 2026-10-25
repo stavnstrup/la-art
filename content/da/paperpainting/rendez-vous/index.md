@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "rendez-vous"
 weight: "280"
+exhibition: "x"
+exOrder: 2
+labels: ""
 ---

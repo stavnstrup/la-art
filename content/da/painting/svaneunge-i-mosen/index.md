@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "svaneunge-i-mosen"
 weight: "640"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

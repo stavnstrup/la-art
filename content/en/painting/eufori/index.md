@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "eufori"
 weight: "480"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "tyrekalv-paa-bornholm"
 weight: "260"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

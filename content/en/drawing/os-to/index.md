@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "os-to"
 weight: "30"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

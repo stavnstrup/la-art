@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "sundance"
 weight: "300"
+exhibition: "x"
+exOrder: 10
+labels: ""
 ---

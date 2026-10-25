@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "skovbund"
 weight: "390"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

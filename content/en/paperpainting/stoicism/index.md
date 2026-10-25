@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "stoicism"
 weight: "150"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

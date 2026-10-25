@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "True"
 slug: "naar-lyset-bryder-frem"
 weight: ""
+exhibition: ""
+exOrder: 
+labels: ""
 ---

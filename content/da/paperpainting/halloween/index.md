@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "halloween"
 weight: "520"
+exhibition: "x"
+exOrder: 8
+labels: ""
 ---

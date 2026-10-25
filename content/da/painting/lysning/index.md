@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "lysning"
 weight: "610"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

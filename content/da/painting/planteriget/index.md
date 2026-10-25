@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "planteriget"
 weight: "620"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

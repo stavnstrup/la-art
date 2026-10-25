@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "januar"
 weight: "590"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

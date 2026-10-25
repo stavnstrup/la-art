@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "efteraarsserenade"
 weight: "140"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

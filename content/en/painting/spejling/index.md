@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "spejling"
 weight: "500"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

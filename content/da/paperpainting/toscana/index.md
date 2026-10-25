@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "toscana"
 weight: "330"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

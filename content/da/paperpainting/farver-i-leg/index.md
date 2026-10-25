@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "farver-i-leg"
 weight: "220"
+exhibition: "x"
+exOrder: 7
+labels: ""
 ---

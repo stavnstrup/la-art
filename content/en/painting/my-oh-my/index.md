@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "my-oh-my"
 weight: "250"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

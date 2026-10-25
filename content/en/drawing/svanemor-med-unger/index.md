@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "svanemor-med-unger"
 weight: "220"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

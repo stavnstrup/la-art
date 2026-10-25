@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "elefantunge"
 weight: "80"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

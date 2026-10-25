@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "come-together"
 weight: "70"
+exhibition: "x"
+exOrder: 4
+labels: ""
 ---

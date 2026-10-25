@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "royal-blue"
 weight: "370"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "vandre-sammen"
 weight: "170"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

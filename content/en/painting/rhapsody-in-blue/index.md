@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "rhapsody-in-blue"
 weight: "310"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

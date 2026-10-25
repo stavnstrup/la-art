@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "fugl-og-menneske"
 weight: "340"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

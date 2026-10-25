@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "jazz"
 weight: "320"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

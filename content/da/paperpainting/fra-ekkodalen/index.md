@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "fra-ekkodalen"
 weight: "600"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

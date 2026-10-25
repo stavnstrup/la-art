@@ -13,4 +13,7 @@ medie: "drawing"
 draft: "False"
 slug: "dreng-ved-vesterhavet"
 weight: "320"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

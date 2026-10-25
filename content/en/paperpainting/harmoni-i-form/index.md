@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "harmoni-i-form"
 weight: "10"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

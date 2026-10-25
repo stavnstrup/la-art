@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "summertime"
 weight: "90"
+exhibition: "x"
+exOrder: 5
+labels: ""
 ---

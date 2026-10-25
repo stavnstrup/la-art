@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "foraar"
 weight: "260"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

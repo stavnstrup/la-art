@@ -13,4 +13,7 @@ medie: "painting"
 draft: "False"
 slug: "vinterglaede"
 weight: "150"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

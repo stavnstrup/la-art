@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "going-wild"
 weight: "40"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

@@ -13,4 +13,7 @@ medie: "paperpainting"
 draft: "False"
 slug: "happiness"
 weight: "130"
+exhibition: ""
+exOrder: 
+labels: ""
 ---

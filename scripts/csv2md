@@ -59,6 +59,9 @@ for language in languages:
                     f.write('draft: "{0}"\n'.format(row["publish"] == 'no'))
                     f.write('slug: "{0}"\n'.format(row["slug"]))
                     f.write('weight: "{0}"\n'.format(row["order"]))
+                    f.write('exhibition: "{0}"\n'.format(row["exhibition"]))
+                    f.write('exOrder: {0}\n'.format(row["exOrder"]))
+                    f.write('labels: "{0}"\n'.format(row["labels"]))
                     f.write("---\n")
                     f.close()
 
