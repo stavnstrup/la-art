@@ -12,7 +12,7 @@ fileName: "2025-so-what.jpg"
 medie: "painting"
 draft: "False"
 slug: "so-what"
-weight: "80"
+weight: "1"
 exhibition: "x"
 exOrder: 1
 labels: ""

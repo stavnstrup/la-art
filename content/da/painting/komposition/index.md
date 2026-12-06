@@ -12,7 +12,7 @@ fileName: "2009-komposition.jpg"
 medie: "painting"
 draft: "False"
 slug: "komposition"
-weight: "10"
+weight: "45"
 exhibition: ""
 exOrder: 
 labels: ""

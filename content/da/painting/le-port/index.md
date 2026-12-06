@@ -7,7 +7,7 @@ method: "Akryl på lærred"
 year: 2021
 price: "500"
 exPrice: "350"
-status: ""
+status: "privat"
 fileName: "2021-le-port.jpg"
 medie: "painting"
 draft: "False"

@@ -1,5 +1,31 @@
 {{ define "main" }}
-<div class="row">
-  <div class="col-12 frontpageContainer">{{ .Content }}</div>
+<div class="row justify-content-center frontpageContainer">
+  <div class="col-12 col-md-10 col-lg-8">
+    {{ with .Params.featured }}
+      {{ with site.GetPage . }}
+        <figure class="frontpageFeatured">
+          {{ partial "artwork-image.html" (dict "page" . "sizes" "(min-width: 992px) 66vw, (min-width: 768px) 83vw, 100vw" "caption" true) }}
+        </figure>
+      {{ else }}
+        {{ warnf "home: featured page %q not found" . }}
+      {{ end }}
+    {{ end }}
+
+    {{ with .Params.featuredRow }}
+      <div class="frontpageRow">
+        {{ range . }}
+          {{ with site.GetPage . }}
+            <figure>
+              {{ partial "artwork-image.html" (dict "page" . "sizes" "(min-width: 768px) 20vw, 50vw" "caption" true) }}
+            </figure>
+          {{ else }}
+            {{ warnf "home: featured page %q not found" . }}
+          {{ end }}
+        {{ end }}
+      </div>
+    {{ end }}
+
+    {{ .Content }}
+  </div>
 </div>
 {{ end }}

@@ -1,0 +1,30 @@
+{{/*
+  Responsive, linked image of an artwork page.
+  Params: page (artwork page), sizes (value for the img sizes attribute),
+          caption (optional bool: show the title below, styled as on the gallery pages).
+*/}}
+{{ $page := .page }}
+{{ $widths := slice 250 350 480 800 1200 1500 }}
+{{ with $page }}
+  {{ with .Resources.GetMatch .Params.fileName }}
+    {{ $src := . }}
+    {{ $srcset := slice }}
+    {{ range $widths }}
+      {{ if ge $src.Width . }}
+        {{ $srcset = $srcset | append (printf "%s %dw" ($src.Resize (printf "%dx webp" .)).RelPermalink .) }}
+      {{ end }}
+    {{ end }}
+    {{ $fallback := cond (ge $src.Width 800) ($src.Resize "800x webp") $src }}
+    <a href="{{ $page.RelPermalink }}">
+      <img
+        src="{{ $fallback.RelPermalink }}"
+        {{ with $srcset }}srcset="{{ delimit . ", " }}"{{ end }}
+        sizes="{{ $.sizes }}"
+        alt="{{ $page.Title }}"
+      />
+      {{ if $.caption }}<p class="caption"><strong>{{ $page.Title }}</strong></p>{{ end }}
+    </a>
+  {{ else }}
+    {{ warnf "artwork-image: no image %q in %s" .Params.fileName .Path }}
+  {{ end }}
+{{ end }}

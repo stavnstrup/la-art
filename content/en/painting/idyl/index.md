@@ -7,7 +7,7 @@ method: "Oil on canvas"
 year: 2011
 price: "500"
 exPrice: "300"
-status: ""
+status: "privat"
 fileName: "2011-idyl.jpg"
 medie: "painting"
 draft: "False"

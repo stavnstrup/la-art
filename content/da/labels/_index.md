@@ -13,7 +13,7 @@ cascade:
 1. Gå til script biblioteket
 2. Download data i CSV format til script biblioteket
 3. Regenerer content filer med csv2md scriptet
-4. Generer værklisten og labels med syncExibition scriptet
+4. Generer værklisten og labels med syncExhibition scriptet
 5. Print ark til PDF filer fra browseren
 6. Kopier PDF filer med labels til et APLI ark, som beskrevet i følgende afsnit
 

@@ -2,25 +2,25 @@
 {{ $end := int (.Get "end") }}
 
 {{ $debuglabel := 0 }}
-{{ $exibitionArray := union hugo.Data.udstilling.labelsInclude (union hugo.Data.udstilling.painting (union hugo.Data.udstilling.paperpainting hugo.Data.udstilling.drawing))  }}
-{{ $exibitionArray :=  $exibitionArray | complement hugo.Data.udstilling.labelsExclude }}
+{{ $exhibitionArray := union hugo.Data.udstilling.labelsInclude (union hugo.Data.udstilling.painting (union hugo.Data.udstilling.paperpainting hugo.Data.udstilling.drawing))  }}
+{{ $exhibitionArray :=  $exhibitionArray | complement hugo.Data.udstilling.labelsExclude }}
 
 {{/* Cast all of the elements in the array to type int using apply - 
      https://discourse.gohugo.io/t/filtering-pages-with-the-in-operator-fails/35196/2 */}}
-{{ $exibitionArray = apply $exibitionArray "int" "." }}
+{{ $exhibitionArray = apply $exhibitionArray "int" "." }}
 
 <div class="printlabels">
   {{/* This did work in 0.148.2 but not in 0.152.2 because different types in the expression.
-       Type of Params.id is uint64 and exibitionArray is int (does that mean int8 int16 or ?)
-       $exibitionPages := where site.RegularPages "Params.id" "in" $exibitionArray */}}
-  {{ $exibitionPages :=  slice }}
+       Type of Params.id is uint64 and exhibitionArray is int (does that mean int8 int16 or ?)
+       $exhibitionPages := where site.RegularPages "Params.id" "in" $exhibitionArray */}}
+  {{ $exhibitionPages :=  slice }}
   {{ $artPages := where site.RegularPages "Type" "eq" "art"}}
   {{ range $artPages }}
-     {{ if in $exibitionArray .Params.id }}
-       {{ $exibitionPages = $exibitionPages | append . }}
+     {{ if in $exhibitionArray .Params.id }}
+       {{ $exhibitionPages = $exhibitionPages | append . }}
      {{ end }}
   {{ end }}
-  {{ range $i, $page := $exibitionPages }}
+  {{ range $i, $page := $exhibitionPages }}
     {{ if and (ge $i $start) (le $i $end) }}
       <div class="label">
         <p><i>{{.Title}}</i>, {{.Params.year}}</p>

@@ -7,7 +7,7 @@ method: "Acrylic on canvas"
 year: 2022
 price: "500"
 exPrice: "300"
-status: ""
+status: "privat"
 fileName: "2022-symphony.jpg"
 medie: "painting"
 draft: "False"

@@ -7,7 +7,7 @@ menu:
 
 ## Kontakt
 
-Kontakt mig på mobil eller mail, hvis du er interesseret i at købe et værk, du finder på mit site. De udstillede malerier er til salg direkte eller via et galleri, mens nogle er solgt og i privateje. Jeg har atelier på min adresse og viser gerne billederne frem efter aftale.
+Kontakt mig på mobil eller mail, hvis du er interesseret i at købe et værk, du finder på mit site. De udstillede malerier er til salg, og priser opgives på forespørgsel. Billeder markeret med privateje er allerede solgt. Mit atelier ligger i Brønshøj, og jeg viser gerne billederne frem efter aftale.
 
 ### Kunstforeninger og virksomheder
 
@@ -17,10 +17,9 @@ Hvis din kunstforening eller virksomhed ønsker en udstilling, aftaler vi nærme
   
 
 Lisbeth Aggerbeck Woll  
-Pilesvinget 79  
-2700 Brønshøj
+Brønshøj
 
-Mobil: 40412109  
+Mobil: +45 40 41 21 09  
 lisbeth@woll.dk  
 [lisbethaggerbeck.dk](https://lisbethaggerbeck.dk)  
-[instagram.com/lisbethaggerbeck/](https://instagram.com/lisbethaggerbeck/)
+{{< icon instagram >}}[instagram.com/lisbethaggerbeck/](https://instagram.com/lisbethaggerbeck/)
