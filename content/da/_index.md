@@ -1,5 +1,5 @@
 ---
-title: 'Home'
+title: 'Forside'
 description: 'Officiel website for Lisbeth'
 menu:
   main:
