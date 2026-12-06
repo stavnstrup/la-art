@@ -37,3 +37,5 @@ showPrices =  false
 [security]
 allowContent = ['.*']
 
+[security.node]
+  disable = true
